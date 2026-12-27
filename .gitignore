@@ -1,0 +1,8 @@
+# derleme ciktilari
+*.exe
+*.obj
+*.res
+
+# kisisel ayarlar
+*.ini
+*.ini.eski
