@@ -54,3 +54,7 @@ Visual Studio başka yerdeyse `derle.bat` içindeki `vcvars64.bat` yolunu deği�
 | `clicker.c` | Programın tamamı |
 | `diller.h` | Çeviriler ve yeni dil ekleme notu |
 | `clicker.rc`, `clicker.ico` | Simge |
+
+## Lisans
+
+[MIT](LICENSE)
